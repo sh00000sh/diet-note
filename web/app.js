@@ -321,7 +321,7 @@ function cleanDay(src){
   d.checks = d.checks || {}; d.extras = d.extras || [];
   for (const [id, on] of Object.entries(d.checks)) if (LEGACY[id] && !(id in PRESET_IDS)) { if (on) d.extras.push({ ...LEGACY[id], pid: id }); delete d.checks[id]; }
   const w = d.workout || {};
-  return { checks: { ...(d.checks||{}) }, water: d.water||0, extras: [...(d.extras||[])],
+  return { updatedAt: +d.updatedAt || 0, checks: { ...(d.checks||{}) }, water: d.water||0, extras: [...(d.extras||[])],
     workout: { parts: [...(w.parts||[])], minutes: w.minutes||0, startedAt: w.startedAt || null, note: w.note||"", summary: w.summary ? { ...w.summary } : undefined, kcal: w.kcal != null ? w.kcal : undefined,
       exercises: (w.exercises||[]).map(e => ({ ...e, sets: e.sets ? e.sets.map(s => ({ ...s })) : undefined })) } };
 }
@@ -1971,8 +1971,12 @@ function attachStore(){
     for (const [id, v] of unsaved) next[id] = v.data;
     cache = next;
     const k = dayKey || keyOf(current);
-    if (!saving && !dirty && cache[k]) day = cleanDay(cache[k]);
-    render(!$("wLog").contains(document.activeElement));
+    // 서버 값이 지금 화면 값보다 더 새로울 때만 바꿔 끼움 (같은 기록으로 바꿔 끼우면 입력칸이 옛 기록을 붙잡고 있어서
+    // 숫자를 적어도 저장이 안 되고, 체크를 누르면 전에 적힌 숫자로 돌아가는 문제가 있었음)
+    const typing = $("wLog").contains(document.activeElement);
+    let swapped = false;
+    if (!saving && !dirty && !typing && cache[k] && (+cache[k].updatedAt || 0) > (+day.updatedAt || 0)) { day = cleanDay(cache[k]); swapped = true; }
+    render(swapped || !typing);
     afterLoad();
   });
 }
