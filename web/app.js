@@ -77,8 +77,8 @@ const PRESET_IDS = PRESET;
 
 // ---------- 운동 목록 ----------
 const EXERCISES = {
-  "가슴": ["팔 돌리기", "가슴 스트레칭", "벤치 프레스", "인클라인 벤치 프레스", "덤벨 프레스", "인클라인 덤벨 프레스", "체스트 프레스 머신", "원 암 체스트 프레스 머신", "해머 아이소 래터럴 체스트 프레스", "인클라인 체스트 머신", "인클라인 프레스 머신", "펙덱 플라이", "펙토럴 플라이", "케이블 플라이", "스미스 벤치 프레스", "스미스 인클라인 벤치 프레스", "딥스", "푸시업"],
-  "등": ["캣카우 스트레칭", "밴드 풀어파트", "바벨 로우", "원 암 덤벨 로우", "티바 로우", "데드리프트", "랫 풀다운", "와이드 그립 랫 풀다운", "클로즈 그립 랫 풀다운", "언더 그립 랫 풀다운", "뉴트럴 그립 랫 풀다운", "원 암 랫 풀다운", "케이블 암 풀다운", "해머 아이소 래터럴 하이 로우", "해머 아이소 래터럴 로우 로우", "시티드 케이블 로우 (롱 풀)", "스미스 벤트오버 로우", "풀업"],
+  "가슴": ["팔 돌리기", "가슴 스트레칭", "벤치 프레스", "인클라인 벤치 프레스", "덤벨 프레스", "인클라인 덤벨 프레스", "체스트 프레스 머신", "원 암 체스트 프레스 머신", "해머 아이소 래터럴 체스트 프레스", "인클라인 체스트 머신", "인클라인 프레스 머신", "펙덱 플라이", "펙토럴 플라이", "케이블 플라이", "스미스 벤치 프레스", "스미스 인클라인 벤치 프레스", "딥스", "어시스트 딥스 머신", "푸시업"],
+  "등": ["캣카우 스트레칭", "밴드 풀어파트", "바벨 로우", "원 암 덤벨 로우", "티바 로우", "데드리프트", "랫 풀다운", "와이드 그립 랫 풀다운", "클로즈 그립 랫 풀다운", "언더 그립 랫 풀다운", "뉴트럴 그립 랫 풀다운", "원 암 랫 풀다운", "케이블 암 풀다운", "해머 아이소 래터럴 하이 로우", "해머 아이소 래터럴 로우 로우", "시티드 케이블 로우 (롱 풀)", "스미스 벤트오버 로우", "풀업", "어시스트 친업 머신"],
   "어깨": ["팔 돌리기", "밴드 외회전", "오버헤드 프레스", "덤벨 숄더 프레스", "덤벨 사이드 레터럴 레이즈", "프론트 레이즈", "숄더 프레스 머신", "리버스 펙 덱 플라이", "리버스 펙토럴 플라이", "덤벨 벤트오버 레이즈", "원 암 케이블 레터럴 레이즈", "페이스풀", "스미스 숄더 프레스"],
   "하체": ["맨몸 스쿼트", "고관절 스트레칭", "스쿼트", "런지", "루마니안 데드리프트", "힙 쓰러스트", "레그 프레스", "시티드 레그 프레스", "핵 스쿼트", "V 스쿼트 머신", "레그 익스텐션", "레그 컬", "힙 어브덕션", "힙 어덕션", "카프 레이즈", "스미스 스쿼트", "스미스 런지", "스미스 힙 쓰러스트", "스미스 카프 레이즈"],
   "팔": ["손목 돌리기", "바벨 컬", "덤벨 컬", "해머 컬", "오버헤드 익스텐션", "덤벨 오버헤드 익스텐션", "라잉 트라이셉스 익스텐션", "케이블 컬", "바이셉스 컬 머신", "트라이셉스 푸시다운"],
@@ -108,6 +108,7 @@ const EX_INFO = {
   "펙덱 플라이": ["fly", "machine", "앉아서 팔을 앞으로 끌어안듯 모으기 · 가슴 안쪽"],
   "펙토럴 플라이": ["fly", "machine", "손잡이를 잡고 팔꿈치를 살짝 굽힌 채 앞으로 모으기 · 가슴 안쪽"],
   "케이블 플라이": ["fly", "cable", "양쪽 케이블을 앞으로 끌어안듯 모으기 · 가슴 안쪽"],
+  "어시스트 딥스 머신": ["dips", "machine", "손잡이를 안쪽·바깥쪽으로 돌려 맞추고 무릎 패드에 무릎을 올린 뒤 몸을 내렸다 밀어 올리기 · 상체를 살짝 숙이면 아랫가슴, 세우면 삼두 · 핀 꽂는 무게는 몸을 받쳐주는 무게라 숫자가 클수록 쉬워요 · 무게판 숫자 그대로 적기"],
   "딥스": ["dips", "body", "평행봉에서 몸을 내렸다 밀어 올리기 · 아랫가슴·삼두"],
   "푸시업": ["pushup", "body", "엎드려 팔굽혀펴기 · 가슴·삼두"],
   "바벨 로우": ["bentrow", "free", "상체를 숙이고 바벨을 배꼽 쪽으로 당기기 · 등 두께"],
@@ -122,6 +123,7 @@ const EX_INFO = {
   "원 암 랫 풀다운": ["pdone", "machine", "손잡이 하나를 한 팔로 잡고 옆구리 쪽으로 당기기 · 좌우 균형 · 한쪽 무게 기준"],
   "케이블 암 풀다운": ["straight", "cable", "팔을 편 채 케이블을 허벅지까지 내리기 · 넓은 등"],
   "시티드 케이블 로우 (롱 풀)": ["row", "cable", "앉아서 손잡이를 배 쪽으로 당기기 · 등 가운데"],
+  "어시스트 친업 머신": ["pullup", "machine", "무릎 패드에 무릎을 올리고 위 손잡이를 잡고 턱까지 당겨 오르기 · 넓은 등 · 핀 꽂는 무게는 몸을 받쳐주는 무게라 숫자가 클수록 쉬워요 · 무게판 숫자 그대로 적기 · 볼륨은 몸무게에서 뺀 값으로 계산"],
   "풀업": ["pullup", "body", "철봉에 매달려 턱까지 당겨 오르기 · 넓은 등"],
   "오버헤드 프레스": ["ohp", "free", "서서 바벨을 머리 위로 밀기 · 어깨 앞·옆"],
   "덤벨 숄더 프레스": ["ohp", "free", "앉아서 덤벨을 머리 위로 밀기 · 어깨"],
@@ -278,7 +280,10 @@ const baseKgOf = name => {
 };
 // 스미스 바 무게 참고값 (제조사 스펙 · 같은 브랜드도 모델·연식마다 달라요)
 const SMITH_BRANDS = [["라이프피트니스", 9], ["해머 스트렝스", 13, "9~14kg"], ["매트릭스", 11], ["테크노짐", 8], ["싸이벡스", 7], ["프리코어", 9, "7~11kg"], ["바디솔리드", 11], ["균형추 없는 홈짐용", 20, "16~20kg"]];
-const setLoad = (name, s) => (+s.kg || 0) + (+s.reps > 0 ? baseKgOf(name) : 0);
+// 보조 머신: 적는 무게는 몸을 받쳐주는 무게 → 실제로 드는 무게 = 몸무게 − 보조 무게 (숫자가 작을수록 잘한 것)
+const ASSIST = new Set(["어시스트 딥스 머신", "어시스트 친업 머신"]);
+const bodyKg = () => TARGET?.weight || 70;
+const setLoad = (name, s) => ASSIST.has(name) ? (+s.reps > 0 ? Math.max(0, bodyKg() - (+s.kg || 0)) : 0) : (+s.kg || 0) + (+s.reps > 0 ? baseKgOf(name) : 0);
 const PARTS = Object.keys(EXERCISES);
 const CARDIO_MET = { "팔 돌리기": 3, "가슴 스트레칭": 2.5, "캣카우 스트레칭": 2.5, "밴드 풀어파트": 3, "밴드 외회전": 3, "맨몸 스쿼트": 4, "고관절 스트레칭": 2.5, "손목 돌리기": 2.5, "데드버그": 3, "러닝머신": 9, "경사 걷기": 6, "사이클": 7, "스텝밀": 9, "로잉머신": 7, "일립티컬": 5 };
 const STRENGTH_MET = 5, MIN_PER_SET = 2.5;
@@ -1376,7 +1381,15 @@ function exNums(e){
   if (isCardio(e)) return { min: +e.minutes || 0 };
   const k = PER_SIDE.has(e.name) ? 2 : 1, done = (e.sets || []).filter(x => +x.reps > 0 && x.done !== false);
   if (!done.length) return null;
-  return { maxKg: Math.max(...done.map(x => +x.kg || 0)), vol: done.reduce((a, x) => a + setLoad(e.name, x) * (+x.reps || 0), 0) * k, reps: done.reduce((a, x) => a + (+x.reps || 0), 0) };
+  return { maxKg: Math.max(...done.map(x => ASSIST.has(e.name) ? setLoad(e.name, x) : +x.kg || 0)), vol: done.reduce((a, x) => a + setLoad(e.name, x) * (+x.reps || 0), 0) * k, reps: done.reduce((a, x) => a + (+x.reps || 0), 0) };
+}
+function nextTip(name, ps, allHigh){
+  if (ASSIST.has(name)) {
+    const low = Math.min(...ps.map(x => +x.kg || 0)), step = low > 20 ? 5 : 2.5, nx = Math.max(0, low - step);
+    return { text: allHigh ? (low > 0 ? `지난번 전부 12회 넘겼어요 · 오늘은 보조 ${one(nx).replace(".0", "")}kg으로 줄여봐요` : "보조 없이 다 했어요 · 이제 맨몸으로 해봐요") : "지난번 기록으로 채웠어요 · 같은 보조 무게로 횟수 1~2개 더 해봐요", cls: allHigh ? "up" : "" };
+  }
+  const top = Math.max(...ps.map(x => +x.kg || 0)), step = top >= 20 ? 2.5 : 1;
+  return { text: allHigh ? `지난번 전부 12회 넘겼어요 · 오늘은 ${one(top + step).replace(".0", "")}kg 도전해봐요` : "지난번 기록으로 채웠어요 · 같은 무게로 횟수 1~2개 더 해봐요", cls: allHigh ? "up" : "" };
 }
 function progInfo(e){
   const prev = lastSetsFor(e.name), a = exNums(e), b = exNums(prev);
@@ -1384,21 +1397,18 @@ function progInfo(e){
   if (!isCardio(e) && e.from === "last" && b) {
     const ps = (prev.sets || []).filter(x => +x.reps > 0 && x.done !== false);
     const allHigh = ps.length && ps.every(x => +x.reps >= 12);
-    const top = Math.max(...ps.map(x => +x.kg || 0)), step = top >= 20 ? 2.5 : 1;
-    return { text: allHigh ? `지난번 전부 12회 넘겼어요 · 오늘은 ${one(top + step).replace(".0", "")}kg 도전해봐요` : "지난번 기록으로 채웠어요 · 같은 무게로 횟수 1~2개 더 해봐요", cls: allHigh ? "up" : "" };
+    return nextTip(e.name, ps, allHigh);
   }
   if (!a || !b) return { text: "", cls: "" };
   if (isCardio(e)) { const d = a.min - b.min; return d ? { text: `지난번보다 ${d > 0 ? "+" : ""}${d}분`, cls: d > 0 ? "up" : "down" } : { text: "지난번과 같아요", cls: "" }; }
   if (e.from === "last") {
     const ps = (prev.sets || []).filter(x => +x.reps > 0 && x.done !== false);
     const allHigh = ps.length && ps.every(x => +x.reps >= 12);
-    const top = Math.max(...ps.map(x => +x.kg || 0));
-    const step = top >= 20 ? 2.5 : 1;
-    return { text: allHigh ? `지난번 전부 12회 넘겼어요 · 오늘은 ${one(top + step).replace(".0", "")}kg 도전해봐요` : "지난번 기록으로 채웠어요 · 같은 무게로 횟수 1~2개 더 해봐요", cls: allHigh ? "up" : "" };
+    return nextTip(e.name, ps, allHigh);
   }
   const dk = Math.round((a.maxKg - b.maxKg) * 10) / 10, dv = Math.round(a.vol - b.vol);
   const parts = [];
-  if (dk) parts.push(`최고 무게 ${dk > 0 ? "+" : ""}${dk}kg`);
+  if (dk) parts.push(ASSIST.has(e.name) ? `보조 무게 ${dk > 0 ? "−" : "+"}${Math.abs(dk)}kg` : `최고 무게 ${dk > 0 ? "+" : ""}${dk}kg`);
   if (dv) parts.push(`볼륨 ${dv > 0 ? "+" : ""}${fmt(dv)}kg`);
   if (!parts.length) return { text: "지난번과 같아요", cls: "" };
   return { text: "지난번보다 " + parts.join(" · "), cls: dk > 0 || (!dk && dv > 0) ? "up" : dk < 0 || dv < 0 ? "down" : "" };
@@ -1444,8 +1454,9 @@ function historyFor(name){
     if (!e || isCardio(e)) continue;
     const done = (e.sets || []).filter(x => +x.reps > 0 && x.done !== false);
     if (!done.length) continue;
-    const best = done.reduce((a, x) => e1rm(+x.kg || 0, +x.reps) > e1rm(+a.kg || 0, +a.reps) ? x : a);
-    out.push({ k, best, rm: e1rm(+best.kg || 0, +best.reps), vol: exNums(e).vol });
+    const ld = x => ASSIST.has(name) ? setLoad(name, x) : +x.kg || 0;
+    const best = done.reduce((a, x) => e1rm(ld(x), +x.reps) > e1rm(ld(a), +a.reps) ? x : a);
+    out.push({ k, best, rm: e1rm(ld(best), +best.reps), vol: exNums(e).vol });
   }
   return out.slice(-6);
 }
@@ -1499,7 +1510,11 @@ function renderLog(){
     const prog = document.createElement("p"); prog.className = "prog";
     const upd = () => { st.textContent = exStatsText(e); const pi = progInfo(e); prog.textContent = pi.text; prog.className = "prog " + pi.cls; prog.hidden = !pi.text; };
     upd(); ex.appendChild(prog);
-    if (!isCardio(e) && (EX_INFO[e.name]?.[1] === "machine" || isSmith(e.name))) {
+    if (ASSIST.has(e.name)) {
+      const br = document.createElement("p"); br.className = "base-row";
+      br.textContent = `보조 무게 · 숫자가 클수록 쉬워요 · 볼륨은 몸무게 ${one(bodyKg()).replace(".0", "")}kg에서 뺀 무게로 계산해요`;
+      ex.appendChild(br);
+    } else if (!isCardio(e) && (EX_INFO[e.name]?.[1] === "machine" || isSmith(e.name))) {
       const b0 = baseKgOf(e.name), sm = isSmith(e.name);
       const br = document.createElement("button"); br.className = "base-row";
       br.textContent = sm
